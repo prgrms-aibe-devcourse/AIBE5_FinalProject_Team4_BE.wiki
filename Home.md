@@ -1,3 +1,4 @@
+<h1 align="center">🦖 Team 우주최강 공룡 Workspace</h1>
 <p align="center">
   이곳은 팀 프로젝트를 위한 모든 <strong>세팅 가이드와 협업 약속</strong>이 모여있는 공간입니다. <br />
   원활한 프로젝트 진행을 위해 반드시 숙지해 주세요!

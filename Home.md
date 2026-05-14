@@ -41,10 +41,10 @@ git checkout develop
 모든 작업은 이슈 단위로 브랜치를 작성합니다.</p>
 
 <details>
-  <summary>🔍 브랜치 상세 역할 보기 (클릭)</summary>
+  <h3><summary>🔍 브랜치 상세 역할 보기 (클릭)</summary></h3>
   <ul>
     <li><strong>main / develop</strong> : 배포 및 개발 통합을 위한 메인 브랜치</li>
-    <li><strong>feature#번호 / refactor#번호</strong> : 신규 기능 및 코드 개선을 위한 보조 브랜치</li>
+    <li><strong>feature#이슈번호 / refactor#이슈번호</strong> : 신규 기능 및 코드 개선을 위한 보조 브랜치</li>
     <li><strong>release#번호 / hotfix#번호</strong> : QA 및 긴급 버그 수정을 위한 브랜치</li>
   </ul>
 </details>

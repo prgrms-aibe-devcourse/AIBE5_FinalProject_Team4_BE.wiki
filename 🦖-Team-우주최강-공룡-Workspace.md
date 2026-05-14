@@ -1,5 +1,3 @@
-<h1 align="center"> 🦖 Team 우주최강 공룡 Workspace </h1>
-
 <p align="center">
   이곳은 팀 프로젝트를 위한 모든 <strong>세팅 가이드와 협업 약속</strong>이 모여있는 공간입니다. <br />
   원활한 프로젝트 진행을 위해 반드시 숙지해 주세요!
@@ -14,20 +12,20 @@
 
 
 <h2 id="1-getting-started"> ⚙️ 1. Getting Started </h2>
-<h3>사전 준비사항(예시)</h3>
+<h3>📋 사전 준비사항(예시)</h3>
 <ul>
   <li><strong>Language:</strong> Java 17</li>
   <li><strong>Framework:</strong> Spring Boot 3.x</li>
   <li><strong>Infrastructure:</strong> Docker (환경 협의 후 가이드 추가 예정)</li>
 </ul>
 
-<h3>저장소 클론 및 시작하기</h3>
+<h3>📋 저장소 클론 및 시작하기</h3>
 <pre style="background-color: #f6f8fa; border-radius: 6px; padding: 16px;">
 <code># 저장소 복제
 git clone https://github.com/prgrms-aibe-devcourse/AIBE5_Project2_Team8.git
 </pre>
 
-<h3> 개발 브랜치로 이동 </h3>
+<h3>📋 개발 브랜치로 이동 </h3>
 <pre style="background-color: #f6f8fa; border-radius: 6px; padding: 16px;">
 <code># 저장소 이동
 cd AIBE5_Project2_Team8 

@@ -31,7 +31,7 @@ git clone https://github.com/prgrms-aibe-devcourse/AIBE5_Project2_Team8.git
 	cd AIBE5_Project2_Team8 <br />
 	git checkout develop
 </code>
-
+</pre>
 
 <h2 id="2-branch-strategy"> 🌳 2. Branch Strategy </h2>
 <p>우리 프로젝트는 <strong>Git Flow</strong> 전략을 기반으로 운영하며, <br/>

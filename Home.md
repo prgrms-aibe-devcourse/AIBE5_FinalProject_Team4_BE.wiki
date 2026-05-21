@@ -4,7 +4,7 @@
   원활한 프로젝트 진행을 위해 반드시 숙지해 주세요!
 </p>
 
-<h2> 📌 목차 </h2>
+<h1> 📌 목차 </h1>
 <ul>
   <li><a href="#1-getting-started">⚙️ 1. Getting Started (환경 세팅)</a></li>
   <li><a href="#2-branch-strategy">🌳 2. Branch Strategy (브랜치 전략)</a></li>

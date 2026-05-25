@@ -7,7 +7,7 @@
 ### 🏗️ Infra
 - [아키텍처 Overview](./인프라-아키텍처)
 - [AWS 세팅 가이드 - 추가 예정](./AWS-세팅-가이드)
-- [환경변수 목록](./환경변수-목록)
+- [환경변수 목록](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/BE-%E2%80%90-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EB%AA%A9%EB%A1%9D)
 
 ### ⚙️ BE
 - [로컬 개발 환경 세팅](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EB%A1%9C%EC%BB%AC-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85-%E2%80%90-BE)

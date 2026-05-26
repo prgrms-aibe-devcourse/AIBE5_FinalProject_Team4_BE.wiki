@@ -5,7 +5,7 @@
 ```
 main          ← 실제 배포 브랜치 (직접 push 금지)
 develop       ← 통합 개발 브랜치
-feature/기능명  ← 기능 개발 브랜치
+feat/기능명     ← 기능 개발 브랜치
 fix/버그명      ← 버그 수정 브랜치
 ```
 
@@ -13,7 +13,7 @@ fix/버그명      ← 버그 수정 브랜치
 
 ```
 1. develop에서 feature 브랜치 생성
-   git checkout -b feature/clothes-register
+   git checkout -b feat/#이슈번호
 
 2. 작업 후 feature → develop PR 생성
 

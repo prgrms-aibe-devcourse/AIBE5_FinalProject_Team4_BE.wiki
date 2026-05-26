@@ -12,7 +12,6 @@
 ### ⚙️ BE
 - [로컬 개발 환경 세팅](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EB%A1%9C%EC%BB%AC-%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85-%E2%80%90-BE)
 - [브랜치 & PR 규칙](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98%E2%80%90PR%E2%80%90%EA%B7%9C%EC%B9%99)
-- [코드 컨벤션](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 🎨 FE
 - [로컬 개발 환경 세팅 - 추가 예정](./FE-로컬-세팅)
@@ -20,7 +19,7 @@
 
 ### 🤝 Convension
 - [API 명세 관리 - 추가 예정](./API-명세-관리)
-- [커밋 컨벤션](./커밋-컨벤션)
+- [코드 & 커밋 컨벤션](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 🔧 Trouble-Shooting
 - [00오류 해결 - 추가 예정](./오류해결)

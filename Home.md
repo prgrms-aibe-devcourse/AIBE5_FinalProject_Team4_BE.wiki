@@ -13,13 +13,9 @@
 - [브랜치 & PR 규칙](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98%E2%80%90PR%E2%80%90%EA%B7%9C%EC%B9%99)
 - [폴더 구조](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 
-### 🎨 FE
-- [로컬 개발 환경 세팅 - 추가 예정](./FE-로컬-세팅)
-- [브랜치 & PR 규칙 - 추가 예정](./브랜치-PR-규칙)
-
 ### 🤝 Convension
 - [API 명세 관리 - 추가 예정](./API-명세-관리)
-- [코드 & 커밋 컨벤션](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [코드 & 커밋 컨벤션](https://www.notion.so/35d3550b7b55811a912dca65f0d0fedd?source=copy_link#35d3550b7b5581619fdef191421a3252)
 
 ### 🔧 Trouble-Shooting
 - [00오류 해결 - 추가 예정](./오류해결)

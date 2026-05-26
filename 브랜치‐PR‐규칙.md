@@ -14,8 +14,7 @@ hotfix/#이슈번호   ← 핫픽스 브랜치 (main 배포 후 버그픽스 브
 ## 작업 흐름
 
 ```
-1. develop에서 feat 브랜치 생성
-   git checkout -b feat/#이슈번호
+1. Issues에서 이슈를 작성하는 과정에서 development으로 브랜치 생성 & checkout
 
 2. 작업 후 feat/#이슈번호 → develop PR 생성
 

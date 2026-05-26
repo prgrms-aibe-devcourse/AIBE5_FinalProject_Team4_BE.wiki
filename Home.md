@@ -6,7 +6,6 @@
 
 ### 🏗️ Infra
 - [아키텍처 Overview](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC%E2%80%90%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
-- [AWS 세팅 가이드 - 추가 예정](./AWS-세팅-가이드)
 - [환경변수 목록](https://github.com/prgrms-aibe-devcourse/AIBE5_FinalProject_Team4_BE/wiki/BE-%E2%80%90-%ED%99%98%EA%B2%BD%EB%B3%80%EC%88%98-%EB%AA%A9%EB%A1%9D)
 
 ### ⚙️ BE

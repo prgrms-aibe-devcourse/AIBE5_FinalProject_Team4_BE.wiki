@@ -6,7 +6,7 @@
 <h3>세팅 흐름 한눈에 보기</h3>
 <pre><code>저장소 Clone
     ↓
-.env 파일 작성  ← 직접 설정이 필요한 유일한 단계
+.env 파일 작성  ← .env.example 파일을 복사하여, 새로 .env파일을 작성하시면 됩니다.
     ↓
 docker-compose up -d  ← MySQL &amp; Redis 자동 구성
     ↓

@@ -1,47 +1,4 @@
-<html><head></head><body><h1>⚙️ Getting Started</h1>
-<blockquote>
-<p>로컬 개발 환경에서 서버를 실행하는 방법을 안내합니다.<br>
-<strong>모든 팀원은 작업 시작 전 반드시 이 가이드를 따라 세팅해 주세요.</strong></p>
-</blockquote>
-<h3>세팅 흐름 한눈에 보기</h3>
-<pre><code>저장소 Clone
-    ↓
-.env 파일 작성  ← .env.example 파일을 복사하여, 새로 .env파일을 작성하시면 됩니다.
-    ↓
-docker-compose up -d  ← MySQL &amp; Redis 자동 구성
-    ↓
-서버 실행
-</code></pre>
-<blockquote>
-<p><code>docker-compose.yml</code>은 이미 레포에 포함되어 있어 별도 설정 없이 바로 사용할 수 있습니다.<br>
-직접 건드려야 하는 건 <strong><code>.env</code> 파일 하나뿐</strong>입니다.</p>
-</blockquote>
-<hr>
-<h2>1. 사전 준비</h2>
-<p>아래 도구들이 설치되어 있는지 확인해 주세요.</p>
-
-도구 | 버전 | 확인 명령어
--- | -- | --
-Java (JDK) | 21 | java -version
-Docker Desktop | 최신 권장 | docker -v
-IntelliJ IDEA | 최신 권장 | -
-
-
-<hr>
-<h2>8. Docker 종료 (작업 종료 시)</h2>
-<pre><code class="language-bash">docker-compose down
-</code></pre>
-<p>데이터까지 초기화하고 싶을 때는 (주의: DB 데이터 삭제됨)</p>
-<pre><code class="language-bash">docker-compose down -v
-</code></pre>
-<hr>
-<h2>❓ 문제 해결</h2>
-<p><strong>Q. <code>docker-compose up</code> 실행 시 포트 충돌 오류가 난다면?</strong><br>
-로컬에 MySQL이 이미 실행 중일 수 있습니다. 로컬 MySQL을 중지하거나 <code>docker-compose.yml</code>의 포트를 변경하세요.</p>
-<p><strong>Q. JWT나 OAuth 관련 오류가 난다면?</strong><br>
-<code>.env</code> 파일이 정상적으로 로드되지 않은 것입니다. 5번 단계의 IntelliJ 환경변수 설정을 다시 확인하세요.</p>
-<p><strong>Q. <code>java.sql.SQLException</code> 이 발생한다면?</strong><br>
-Docker 컨테이너가 실행 중인지 <code>docker ps</code> 로 확인하고, MySQL이 <code>healthy</code> 상태인지 확인하세요.</p></body></html># ⚙️ Getting Started
+# ⚙️ Getting Started
 
 > 로컬 개발 환경에서 서버를 실행하는 방법을 안내합니다.  
 > **모든 팀원은 작업 시작 전 반드시 이 가이드를 따라 세팅해 주세요.**
@@ -51,7 +8,7 @@ Docker 컨테이너가 실행 중인지 <code>docker ps</code> 로 확인하고,
 ```
 저장소 Clone
     ↓
-.env 파일 작성  ← 직접 설정이 필요한 유일한 단계
+.env 파일 작성  ← .env.example 파일을 복사하여, 새로 .env파일을 작성하시면 됩니다.
     ↓
 docker-compose up -d  ← MySQL & Redis 자동 구성
     ↓

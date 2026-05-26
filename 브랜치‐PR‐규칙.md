@@ -28,3 +28,6 @@ fix/버그명      ← 버그 수정 브랜치
 - 본문: PR 템플릿에 맞게 작성
 - 리뷰어: 최소 1명 지정 필수
 - CI 통과 후 머지
+
+## 레퍼런스
+[PR & 코드 리뷰 규칙](https://www.notion.so/35d3550b7b55811a912dca65f0d0fedd?source=copy_link#35d3550b7b5581a591a8f778400eb69d)
